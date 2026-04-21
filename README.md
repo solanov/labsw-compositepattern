@@ -1,0 +1,1 @@
+# labsw-compositepattern
