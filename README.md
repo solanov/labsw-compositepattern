@@ -40,5 +40,6 @@ Implement `MenuCategory`:
 
 ## Expected Output
 When run, your client application should produce output similar to:
+
 ![Expected Output](images/ExpectedOutput.png)
 
