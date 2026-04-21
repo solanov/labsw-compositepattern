@@ -1,1 +1,1 @@
-# labsw-compositepattern
+# Composite Design Pattern Lab SW
